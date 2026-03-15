@@ -1,0 +1,27 @@
+[
+  {
+    "id": "S1001",
+    "firstName": "Mohtashim",
+    "lastName": "Mohammad",
+    "email": "mohtashim.mohammad@tutorialpoint.org",
+    "password": "pass123",
+    "collegeId": "col-102"
+  },
+  {
+    "id": "S1002",
+    "firstName": "Kannan",
+    "lastName": "Sudhakaran",
+    "email": "kannan.sudhakaran@tutorialpoint.org",
+    "password": "pass123",
+    "collegeId": "col-101"
+  },
+  {
+    "id": "S1003",
+    "firstName": "Kiran",
+    "lastName": "Panigrahi",
+    "email": "kiran.panigrahi@tutorialpoint.org",
+    "password": "pass123",
+    "collegeId": "col-101"
+  }
+]
+

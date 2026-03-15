@@ -1,0 +1,23 @@
+type Query {
+    students: [Student!]!
+    student(id: String!): Student
+    colleges: [College!]!
+    college(id: String!): College
+}
+
+type Student {
+    id: String!
+    firstName: String!
+    lastName: String!
+    email: String!
+    password: String!
+    collegeId: String!
+}
+
+type College {
+    id: String!
+    name: String!
+    location: String!
+    rating: Float!
+}
+
